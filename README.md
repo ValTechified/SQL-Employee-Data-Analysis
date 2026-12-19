@@ -78,5 +78,4 @@ Skills Demonstrated
 •  ORDER BY and LIMIT for sorting results
 •  GROUP BY with COUNT() and AVG()
 •  HAVING for filtering grouped data
-
-• ✅ INNER JOIN to combine tables
+•  INNER JOIN to combine tables
